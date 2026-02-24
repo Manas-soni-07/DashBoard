@@ -1,0 +1,41 @@
+
+.sidebar {
+width: 220px;
+min-height: 100vh;
+background-color: #020617;
+color: #ffffff;
+padding: 20px;
+}
+
+
+.sidebar-title {
+font-size: 20px;
+font-weight: 600;
+margin-bottom: 30px;
+text-transform: capitalize;
+}
+
+
+.sidebar-menu {
+list-style: none;
+padding: 0;
+}
+
+
+.menu-item {
+padding: 12px 15px;
+margin-bottom: 10px;
+border-radius: 6px;
+cursor: pointer;
+transition: background 0.2s;
+}
+
+
+.menu-item:hover {
+background-color: #1e293b;
+}
+
+
+.menu-item.active {
+background-color: #2563eb;
+}
